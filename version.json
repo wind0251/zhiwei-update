@@ -1,15 +1,14 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.0",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.0.apk",
-  "md5": "82dda57e42b692835a598f6d921eaf6e",
+  "versionCode": 13,
+  "versionName": "1.2.1",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.1.apk",
+  "md5": "9228309ebe982904dde90ac25fca65e5",
   "notes": [
-    "新增：框选页「旋转」按钮（图片转 90°）；识别时遇到旋转图片自动转正再出图",
-    "改进：坐标精度规则（对边平行等长、直角、整数坐标）"
+    "新增：图形 JSON 增加 rotation 字段，模型量原方向坐标，App 按 rotation 自动转正（0/90/180/270）"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.0.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.0.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.1.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.1.apk"
   ]
 }
