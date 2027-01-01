@@ -1,15 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "1.2.5",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.5.apk",
-  "md5": "b7418cc66665cb9e37d9fa40d5b8c4e7",
+  "versionCode": 18,
+  "versionName": "1.2.6",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.6.apk",
+  "md5": "059b562c17090ba37b8129aa33b9aceb",
   "notes": [
-    "新增：视觉识别后先用 MiniMax 校对图形 JSON（透视/中点/虚实线/去铅笔线），校对后再画教材式 SVG",
-    "主图恢复为教材式重绘；原图照片收进「看原图照片」折叠"
+    "修正：题目里印刷的连线（AE、EF、AF）是虚线，不再当作学生铅笔线删掉"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.5.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.5.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.6.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.6.apk"
   ]
 }
