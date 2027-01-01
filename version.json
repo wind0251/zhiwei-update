@@ -1,14 +1,15 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.5.apk",
-  "md5": "ea0c746c5c329ac65e0e7384eca6310a",
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.6.apk",
+  "md5": "13f68fbc6702b0ed22cdd20d7e8041af",
   "notes": [
-    "新增：拍照识别选图后，图片右上角有删除图标，点 × 即可删掉这张图"
+    "修复：框选识别结果页没显示带辅助线的图（crop.html 之前没接 svgAux）",
+    "改进：几何图形还原先写坐标表再画，中点/垂足按坐标算，底面用斜二测"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.5.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.5.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.6.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.6.apk"
   ]
 }
