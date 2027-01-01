@@ -1,15 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.8",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.8.apk",
-  "md5": "6b27a5592aa50547dae37a5b5bc96a8e",
+  "versionCode": 21,
+  "versionName": "1.2.9",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.9.apk",
+  "md5": "4e81cbdf7f587dc0ff5a8ee090d8896a",
   "notes": [
-    "重构：MiniMax 不再核对歪坐标，直接按题目重画教材式标准图（PA/AB/AD/AE/EF/AF 虚线、PB/PC/PD/BC/CD 实线、E/F 中点）",
-    "MiniMax max_tokens 提到 8000；与讲解并行，30 秒超时"
+    "图形重画从 MiniMax 改用 DeepSeek 文本模型（1.2 秒，原来 MiniMax 要 79 秒）；整条流程回到 8 秒左右"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.8.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.8.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.9.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.9.apk"
   ]
 }
