@@ -1,11 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.1.apk",
-  "md5": "df39be8fa91a008ca8629cb5c6ddfafb",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.2.apk",
+  "md5": "b6b229cb9f737ed23c511a381abf3bb6",
   "notes": [
-    "对外分发版：不含 API key 与本机使用数据",
-    "默认更新源改为 GitHub Pages"
+    "新增：下载地址自动切换（jsDelivr 失败自动换备用地址）"
   ],
-  "force": false
+  "force": false,
+  "urls": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.2.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.2.apk"
+  ]
 }
