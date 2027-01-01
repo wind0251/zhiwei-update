@@ -1,17 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.4.apk",
-  "md5": "8f760ffed643a71ab4eed03a0392de85",
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.5.apk",
+  "md5": "ea0c746c5c329ac65e0e7384eca6310a",
   "notes": [
-    "修复：分镜 JSON 解析失败（空返回/截断会重试并修复）",
-    "修复：讲题默认 turbo 导致辅助线标注没跑；现在始终生成带辅助线的第二张图",
-    "新增：原图 + 带辅助线图（答案右侧浮动，点图放大）",
-    "改进：几何体还原提示词（透视/虚线/顶点标注/自查）"
+    "新增：拍照识别选图后，图片右上角有删除图标，点 × 即可删掉这张图"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.4.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.4.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.5.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.5.apk"
   ]
 }
