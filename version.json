@@ -1,0 +1,11 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "url": "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.1.apk",
+  "md5": "df39be8fa91a008ca8629cb5c6ddfafb",
+  "notes": [
+    "对外分发版：不含 API key 与本机使用数据",
+    "默认更新源改为 GitHub Pages"
+  ],
+  "force": false
+}
