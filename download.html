@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知微 · 下载</title>
+<style>
+  body { margin:0; font: 15px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif; color:#0f172a; background:#f6f7f9; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .sub { color:#64748b; margin-bottom: 20px; }
+  .card { background:#fff; border:1px solid rgba(15,23,42,.08); border-radius:18px; padding:18px; margin-bottom:14px; }
+  .btn { display:block; text-align:center; padding:14px; border-radius:14px; background:#2563eb; color:#fff; text-decoration:none; font-weight:600; }
+  ul { padding-left:20px; margin:8px 0 0; }
+  code { word-break: break-all; font-size: 12.5px; color:#475569; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>知微 · AI 学伴</h1>
+  <div class="sub" id="ver">正在读取版本信息…</div>
+  <div class="card">
+    <a class="btn" id="dl" href="#">下载最新版</a>
+    <div style="margin-top:12px">md5：<code id="md5">—</code></div>
+  </div>
+  <div class="card"><b>更新内容</b><ul id="notes"></ul></div>
+  <div class="card">
+    <b>安装说明</b>
+    <ul>
+      <li>已装过知微的：直接安装即可覆盖，<b>错题本、记忆、清单勾选、配置都不会丢</b>。</li>
+      <li>第一次装的：系统会提示"允许安装未知应用"，打开后返回继续安装。</li>
+      <li>华为/小米可能提示"未经过安全检测"，点"继续安装"。</li>
+    </ul>
+  </div>
+</div>
+<script>
+fetch('version.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+  document.getElementById('ver').textContent = '当前版本 ' + (j.versionName || '') + '（' + j.versionCode + '）';
+  document.getElementById('dl').href = j.url || '#';
+  document.getElementById('md5').textContent = j.md5 || '—';
+  var ul = document.getElementById('notes');
+  (j.notes || []).forEach(function (n) { var li = document.createElement('li'); li.textContent = n; ul.appendChild(li); });
+}).catch(function () {
+  document.getElementById('ver').textContent = '读取版本信息失败，请直接下载 APK';
+});
+</script>
+</body>
+</html>
