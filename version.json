@@ -1,14 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.8.apk",
-  "md5": "6cfca4dbed0bf493253fbe4bda6dad48",
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.9.apk",
+  "md5": "441c5d3c881b841adab5419d1fee5fbd",
   "notes": [
-    "改进：图形还原改为 1:1 复刻图片布局（先写布局再画，不按题干套模板）"
+    "重构：图形还原改由模型输出点/边 JSON，App 本地画 SVG（布局 1:1 复刻，不再让模型自由画图）"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.8.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.8.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.9.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.9.apk"
   ]
 }
