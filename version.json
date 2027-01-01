@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.2",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.2.apk",
-  "md5": "d85c61c2bc3b76e28c5ba7ec3ad1187b",
+  "versionCode": 15,
+  "versionName": "1.2.3",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.3.apk",
+  "md5": "8af6cbd2ac43e4997a84404bf5e860bb",
   "notes": [
-    "原图改为直接用你框选的裁剪照片（1:1，带自动转正）；SVG 重绘降为兜底",
-    "错题详情同样显示照片"
+    "原图改回教材式 SVG 重绘（约束驱动：中点/PA垂直/正方形底板自动纠正 + 自动居中缩放 + 字母避让）",
+    "照片收进「看原图照片」折叠；旋转按钮保留"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.2.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.2.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.3.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.3.apk"
   ]
 }
