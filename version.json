@@ -1,15 +1,15 @@
 {
-  "versionCode": 22,
-  "versionName": "1.3.0",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.3.0.apk",
-  "md5": "7cd06e455cd5d0a75a0788592ed94e15",
+  "versionCode": 23,
+  "versionName": "1.3.1",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.3.1.apk",
+  "md5": "8e735bd5b818fe69fe825015445e3778",
   "notes": [
-    "新增：图/讲解谁先出来就先显示谁（图形 ~3 秒先出，讲解 ~6 秒跟上，辅助线 ~7.5 秒）",
-    "重画温度调到 0，输出更稳定（11 条线、6 条虚线）"
+    "修复：turbo 快路径默认开着把联网/calc/参谋审校/校对全跳过了；现在默认走完整流程",
+    "所有模型温度改 0"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.3.0.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.3.0.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.3.1.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.3.1.apk"
   ]
 }
