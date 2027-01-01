@@ -1,14 +1,14 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.7",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.7.apk",
-  "md5": "729ca0ed9010870b85b8770fa5cfdb28",
+  "versionCode": 10,
+  "versionName": "1.1.8",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.1.8.apk",
+  "md5": "6cfca4dbed0bf493253fbe4bda6dad48",
   "notes": [
-    "改进：图形还原只画印刷线（去掉学生铅笔辅助线）、虚实线严格照原图、加四棱锥示例"
+    "改进：图形还原改为 1:1 复刻图片布局（先写布局再画，不按题干套模板）"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.7.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.7.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.1.8.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.1.8.apk"
   ]
 }
