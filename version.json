@@ -1,15 +1,15 @@
 {
-  "versionCode": 19,
-  "versionName": "1.2.7",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.7.apk",
-  "md5": "84f92fef629adab5cc90a43e3a906ce5",
+  "versionCode": 20,
+  "versionName": "1.2.8",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.8.apk",
+  "md5": "6b27a5592aa50547dae37a5b5bc96a8e",
   "notes": [
-    "修复：MiniMax 校对把 rotation 写成 0 导致图又转 90°；现在先按 rotation 把坐标转正再校对，rotation 原文保留",
-    "提速：去掉多余的第二次视觉调用；MiniMax 校对与讲解并行、限 25 秒；生成时间回到 10-20 秒"
+    "重构：MiniMax 不再核对歪坐标，直接按题目重画教材式标准图（PA/AB/AD/AE/EF/AF 虚线、PB/PC/PD/BC/CD 实线、E/F 中点）",
+    "MiniMax max_tokens 提到 8000；与讲解并行，30 秒超时"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.7.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.7.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.8.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.8.apk"
   ]
 }
