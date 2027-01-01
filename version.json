@@ -1,14 +1,15 @@
 {
-  "versionCode": 18,
-  "versionName": "1.2.6",
-  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.6.apk",
-  "md5": "059b562c17090ba37b8129aa33b9aceb",
+  "versionCode": 19,
+  "versionName": "1.2.7",
+  "url": "https://cdn.jsdelivr.net/gh/wind0251/zhiwei-update@main/zhiwei-1.2.7.apk",
+  "md5": "84f92fef629adab5cc90a43e3a906ce5",
   "notes": [
-    "修正：题目里印刷的连线（AE、EF、AF）是虚线，不再当作学生铅笔线删掉"
+    "修复：MiniMax 校对把 rotation 写成 0 导致图又转 90°；现在先按 rotation 把坐标转正再校对，rotation 原文保留",
+    "提速：去掉多余的第二次视觉调用；MiniMax 校对与讲解并行、限 25 秒；生成时间回到 10-20 秒"
   ],
   "force": false,
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.6.apk",
-    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.6.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wind0251/zhiwei-update/main/zhiwei-1.2.7.apk",
+    "https://wind0251.github.io/zhiwei-update/zhiwei-1.2.7.apk"
   ]
 }
